@@ -1,0 +1,467 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Eswar J - Mechanical Design Engineer</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&family=Orbitron:wght@700&display=swap" rel="stylesheet">
+    <style>
+        body {
+            font-family: 'Inter', sans-serif;
+            background-color: #0d1117;
+            background-image: radial-gradient(circle at 15% 50%, rgba(0, 210, 255, 0.15) 0%, transparent 40%),
+                              radial-gradient(circle at 85% 80%, rgba(255, 0, 225, 0.15) 0%, transparent 40%);
+            color: #e6e6e6;
+            overflow-x: hidden;
+            transition: background-color 0.5s ease;
+        }
+
+        .text-neon-cyan { color: #00d2ff; }
+        .bg-gradient-neon { background: linear-gradient(90deg, rgba(0,210,255,1) 0%, rgba(255,0,225,1) 100%); }
+
+        /* Custom scrollbar */
+        ::-webkit-scrollbar { width: 8px; }
+        ::-webkit-scrollbar-track { background: #0d1117; }
+        ::-webkit-scrollbar-thumb { background: #00d2ff; border-radius: 4px; }
+        ::-webkit-scrollbar-thumb:hover { background: #0099cc; }
+
+        /* Glassmorphic card effect */
+        .card-glass {
+            background: rgba(30, 41, 59, 0.4);
+            backdrop-filter: blur(10px);
+            -webkit-backdrop-filter: blur(10px);
+            border: 1px solid rgba(255, 255, 255, 0.1);
+            box-shadow: 0 8px 32px 0 rgba(0, 0, 0, 0.37);
+            transition: transform 0.3s ease, box-shadow 0.3s ease;
+        }
+        .card-glass:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 12px 48px 0 rgba(0, 0, 0, 0.5);
+        }
+
+        /* Hero section specific styles */
+        .hero-content {
+            position: relative;
+            z-index: 10;
+        }
+
+        /* Typing Effect */
+        .typing-effect::after {
+            content: '|';
+            animation: blink-caret 1s infinite;
+        }
+
+        @keyframes blink-caret {
+            from, to { border-color: transparent }
+            50% { border-color: #fff; }
+        }
+
+        /* SVG icons */
+        .icon {
+            display: inline-block;
+            width: 1.5em;
+            height: 1.5em;
+            fill: currentColor;
+            vertical-align: middle;
+            margin-right: 0.5rem;
+        }
+
+        /* Navigation Strip */
+        .nav-strip {
+            position: fixed;
+            top: 0;
+            left: 0;
+            right: 0;
+            background: rgba(13, 17, 23, 0.8);
+            backdrop-filter: blur(10px);
+            z-index: 1000;
+            padding: 1rem;
+            display: flex;
+            justify-content: center;
+            gap: 2rem;
+            border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+        }
+
+        .nav-link {
+            font-family: 'Orbitron', sans-serif;
+            text-transform: uppercase;
+            font-weight: 700;
+            color: #e6e6e6;
+            transition: color 0.3s ease;
+        }
+
+        .nav-link:hover {
+            color: #00d2ff;
+        }
+    </style>
+</head>
+<body class="bg-gray-900 text-gray-200">
+
+    <!-- Navigation Strip -->
+    <nav class="nav-strip hidden md:flex">
+        <a href="#major-projects" class="nav-link">Major Projects</a>
+        <a href="#expertise" class="nav-link">Expertise</a>
+        <a href="#experience" class="nav-link">Experience</a>
+        <a href="#personal-details" class="nav-link">Personal Details</a>
+    </nav>
+
+    <!-- Hero Section -->
+    <header id="hero" class="relative min-h-screen flex items-center justify-center p-8 text-center overflow-hidden">
+        <div class="hero-content z-10 max-w-4xl mx-auto card-glass p-12 rounded-xl">
+            <img src="https://raw.githubusercontent.com/githubs010/PrasadPortfolio/main/WhatsApp%20Image%202025-08-07%20at%2011.36.52_5324e991.jpg" alt="Eswar J Profile Photo" class="mx-auto rounded-full w-32 h-32 object-cover mb-6 border-2 border-neon-cyan p-1">
+            <h1 class="text-3xl md:text-5xl font-black font-['Orbitron'] text-white tracking-wide leading-tight mb-2">
+                <span id="typed-text"></span>
+            </h1>
+            <p class="text-xl md:text-3xl mt-4 bg-clip-text text-transparent bg-gradient-to-r from-neon-cyan to-fuchsia-500 font-semibold">
+                Mechanical Design Engineer
+            </p>
+            <p class="mt-8 text-lg max-w-2xl mx-auto text-gray-200">
+                With over 7 years of hands-on experience in automotive product design and development for heavy engineering, proficient in CAD tools, GD&T, and various manufacturing processes.
+            </p>
+            <div class="mt-12 flex justify-center space-x-6 text-xl">
+                <a href="mailto:eshwarj997@gmail.com" class="text-neon-cyan hover:text-white transition-colors duration-300">
+                    <svg class="icon" viewBox="0 0 24 24"><path d="M22 6c0-1.1-.9-2-2-2H4c-1.1 0-2 .9-2 2v12c0 1.1.9 2 2 2h16c1.1 0 2-.9 2-2V6zm-2 0l-8 5-8-5h16zm0 12H4V8l8 5 8-5v10z"/></svg>
+                    eshwarj997@gmail.com
+                </a>
+                <a href="tel:7729075997" class="text-fuchsia-500 hover:text-white transition-colors duration-300">
+                    <svg class="icon" viewBox="0 0 24 24"><path d="M6.62 10.79c1.44 2.83 3.76 5.14 6.59 6.59l2.2-2.2c.27-.27.67-.36 1.02-.24 1.12.37 2.33.57 3.57.57.55 0 1 .45 1 1V20c0 .55-.45 1-1 1-9.39 0-17-7.61-17-17 0-.55.45-1 1-1h3.5c.55 0 1 .45 1 1 0 1.25.2 2.45.57 3.57.11.35.03.74-.25 1.02l-2.2 2.2z"/></svg>
+                    7729075997
+                </a>
+            </div>
+        </div>
+    </header>
+
+    <div class="container mx-auto px-4 py-16">
+        
+        <!-- Major Projects Section -->
+        <section id="major-projects" class="mb-20">
+            <h2 class="text-4xl md:text-5xl font-bold text-center font-['Orbitron'] text-neon-cyan mb-8">Major Projects</h2>
+            <div class="gradient-line"></div>
+            
+            <div class="grid md:grid-cols-2 gap-10">
+                <div class="p-8 rounded-xl card-glass">
+                    <img src="http://deere.com/assets/images/region-4/products/harvesting/hero-r4k011349-rrd-1366x347.jpg" alt="John Deere Project" class="w-full h-64 object-cover rounded mb-4">
+                    <h3 class="text-3xl font-semibold text-white">Concept Design and Modeling for John Deere</h3>
+                    <p class="text-gray-400 mt-2">Roles: Developed new concept designs, modeled gearbox child parts, and designed gearbox housing for casting components. Applied DFM/DFA principles to optimize designs for a harvester machine.</p>
+                </div>
+                
+                <div class="p-8 rounded-xl card-glass">
+                    <img src="https://s7d2.scene7.com/is/image/Caterpillar/CM20220428-8ef37-59583" alt="Caterpillar Engine" class="w-full h-64 object-cover rounded mb-4">
+                    <h3 class="text-3xl font-semibold text-white">Modeling and Detailing for Caterpillar</h3>
+                    <p class="text-gray-400 mt-2">Roles: Managed ECN and revisions, generated detailed drawings for engine components, and conducted checks against 1E specifications and GD&T standards for various Caterpillar engines.</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- Professional Expertise & Skills Section -->
+        <section id="expertise" class="mb-20">
+            <h2 class="text-4xl md:text-5xl font-bold text-center font-['Orbitron'] text-neon-cyan mb-8">Professional Expertise</h2>
+            <div class="gradient-line"></div>
+            
+            <div class="grid md:grid-cols-2 gap-10">
+                <div class="p-8 rounded-xl card-glass">
+                    <h3 class="text-2xl font-semibold mb-4 text-white">Summary</h3>
+                    <ul class="list-disc list-inside space-y-2 text-gray-300">
+                        <li>Over 7 years of experience in automotive product design and development.</li>
+                        <li>Currently a Design Engineer at Cyient LTD., Hyderabad, since January 2023.</li>
+                        <li>Underwent a 1-year industrial training program at L&T Switch Gear., Gujarat, from June 2016 to June 2017.</li>
+                        <li>Hands-on experience in product design and development for heavy engineering.</li>
+                        <li>Strong knowledge in molds, press tools, and fixture designing.</li>
+                        <li>Proficient in various manufacturing processes including casting, sheet metal, and plastics.</li>
+                        <li>Solid understanding of tolerance stack-up, GD&T, and welding.</li>
+                        <li>Familiarity with Teamcenter, Product Lifecycle Management (PLM) tools, and Windchill.</li>
+                        <li>Knowledgeable in casting, forging, plastic injection molding, metal parts machining, sheet metal processes, and machining processes.</li>
+                    </ul>
+                </div>
+
+                <div class="p-8 rounded-xl card-glass">
+                    <h3 class="text-2xl font-semibold mb-4 text-white">Technical Skills</h3>
+                    <div class="space-y-4">
+                        <div>
+                            <p class="font-semibold text-neon-cyan">CAD Tools:</p>
+                            <span class="text-gray-300">Pro-E, Creo 2.0, Creo 4.0, Creo 7, Catia V5</span>
+                        </div>
+                        <div>
+                            <p class="font-semibold text-neon-cyan">ERP & PDM:</p>
+                            <span class="text-gray-300">Teamcenter</span>
+                        </div>
+                        <div>
+                            <p class="font-semibold text-neon-cyan">Design & Manufacturing:</p>
+                            <span class="text-gray-300">Molds, Press Tools, Fixture Designing, Casting, Sheet Metal, Plastics, GD&T, Welding, Reverse Engineering, 5S Methodologies, Kaizen</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Core Competencies Section -->
+        <section id="core-competencies" class="mb-20">
+            <h2 class="text-4xl md:text-5xl font-bold text-center font-['Orbitron'] text-neon-cyan mb-8">Core Competencies</h2>
+            <div class="gradient-line"></div>
+            <div class="p-8 rounded-xl card-glass">
+                <ul class="list-disc list-inside space-y-2 text-gray-300">
+                    <li>Automotive product design and development (7+ years)</li>
+                    <li>Hands-on experience in product design and development for heavy engineering.</li>
+                    <li>Strong knowledge in molds, press tools, and fixture designing.</li>
+                    <li>Proficient in various manufacturing processes including casting, sheet metal, and plastics.</li>
+                    <li>Solid understanding of tolerance stack-up, GD&T, and welding.</li>
+                    <li>Familiarity with Teamcenter, Product Lifecycle Management (PLM) tools, and Windchill.</li>
+                    <li>Proficient in CAD tools such as Pro-E, Creo (versions 2.0, 4.0, 7), and Catia V5.</li>
+                    <li>Experience in reverse engineering, preventive maintenance, and troubleshooting various molds.</li>
+                    <li>Implementation of kaizen and 5S methodologies to improve production efficiency.</li>
+                </ul>
+            </div>
+        </section>
+
+        <!-- Academic Chronicle -->
+        <section id="education" class="mb-20">
+            <h2 class="text-4xl md:text-5xl font-bold text-center font-['Orbitron'] text-neon-cyan mb-8">Academic Chronicle</h2>
+            <div class="gradient-line"></div>
+            <div class="p-8 rounded-xl card-glass text-center">
+                <p class="text-xl font-semibold text-white">Diploma in Tool and Die Making</p>
+                <p class="text-gray-400">NTTF, Hyderabad | June 2016</p>
+            </div>
+        </section>
+
+        <!-- Work Experience Section -->
+        <section id="experience" class="mb-20">
+            <h2 class="text-4xl md:text-5xl font-bold text-center font-['Orbitron'] text-neon-cyan mb-8">Work Experience</h2>
+            <div class="gradient-line"></div>
+
+            <div class="space-y-12 mt-8">
+                <!-- Cyient LTD -->
+                <div class="p-8 rounded-xl card-glass">
+                    <img src="http://deere.com/assets/images/region-4/products/harvesting/hero-r4k011349-rrd-1366x347.jpg" alt="Cyient LTD Project" class="w-full h-40 object-cover rounded mb-4">
+                    <h3 class="text-3xl font-semibold text-white">Design Engineer at Cyient LTD.</h3>
+                    <p class="text-gray-400">Hyderabad, India | February 2023 - Present</p>
+                    <ul class="list-disc list-inside mt-4 space-y-2 text-gray-300">
+                        <li>Developed new concept designs and models for casting components, ensuring adherence to project timelines and quality standards.</li>
+                        <li>Modeled gearbox child parts including shafts, pinions, and gears according to precise customer specifications.</li>
+                        <li>Designed gearbox housing (Cast Iron) from scratch, considering size and complexity factors.</li>
+                        <li>Applied Design for Manufacturability (DFM) and Design for Assembly (DFA) principles to optimize designs.</li>
+                        <li>Collaborated closely with cross-functional teams to identify and proactively address manufacturing and assembly challenges.</li>
+                        <li>Implemented design modifications aimed at improving manufacturability and reducing costs.</li>
+                        <li>Developed core and cavity for the differential case, ensuring efficient and precise casting processes.</li>
+                        <li>Conducted weekly discussions with the foundry to review casting processes and optimize designs.</li>
+                        <li>Provided CAD support for designing and drafting drivetrain components.</li>
+                        <li>Conducted skeleton modeling, copy-geometry merge inheritance, and reverse engineering tasks.</li>
+                        <li>Utilized advanced part modeling, assembly modeling, and surfacing techniques using Creo 7.0.</li>
+                        <li>Incorporated feedback from CAE team and customers to refine and finalize models.</li>
+                        <li>Produced production drawings with Geometric Dimensioning and Tolerancing (GD&T) in accordance with ASME Y14.5 2009 standards.</li>
+                        <li>Conducted regular knowledge-sharing activities and case studies.</li>
+                    </ul>
+                </div>
+                
+                <!-- Onward Technologies -->
+                <div class="p-8 rounded-xl card-glass">
+                    <img src="https://s7d2.scene7.com/is/image/Caterpillar/CM20220428-8ef37-59583" alt="Caterpillar Engine" class="w-full h-40 object-cover rounded mb-4">
+                    <h3 class="text-3xl font-semibold text-white">Design Engineer at Onward Technologies Limited</h3>
+                    <p class="text-gray-400">Chennai, India | December 2019 - December 2022</p>
+                    <ul class="list-disc list-inside mt-4 space-y-2 text-gray-300">
+                        <li>Demonstrated proficiency in modeling and generating detailed drawings for a diverse range of components, including sheet metal, rolled parts, casting engine components, and machine assemblies.</li>
+                        <li>Expertly executed background group assemblies and meticulously detailed designs, accompanied by accurate Bill of Materials (BOM) Balloons.</li>
+                        <li>Managed Engineering Change Orders (ECN) and Notice of Revisions, ensuring seamless integration of modifications.</li>
+                        <li>Conducted thorough checks of drawings against 1E specifications and GD&T standards.</li>
+                        <li>Collaborated closely with Quality checkers to ensure error-free delivery of finalized designs.</li>
+                        <li>Designed innovative plastic components for diverse product applications.</li>
+                        <li>Engaged collaboratively with product development teams, actively incorporating design requirements and specifications.</li>
+                        <li>Conducted comprehensive feasibility studies and analyses to optimize designs.</li>
+                        <li>Utilized CAD software to create sophisticated 3D models and detailed technical drawings.</li>
+                        <li>Effectively communicated design concepts, recommendations, and insights to stakeholders.</li>
+                        <li>Fostered strong relationships with suppliers and manufacturers.</li>
+                        <li>Actively participated in design reviews and brainstorming sessions.</li>
+                    </ul>
+                </div>
+                
+                <!-- GGS -->
+                <div class="p-8 rounded-xl card-glass">
+                    <img src="https://s7d2.scene7.com/is/image/Caterpillar/CM20220428-8ef37-59583" alt="Caterpillar Engine" class="w-full h-40 object-cover rounded mb-4">
+                    <h3 class="text-3xl font-semibold text-white">Junior Design Engineer at GGS</h3>
+                    <p class="text-gray-400">Hyderabad, India | February 2019 - October 2019</p>
+                    <ul class="list-disc list-inside mt-4 space-y-2 text-gray-300">
+                        <li>Modeled and detailed piece parts, assemblies, and group drawings in accordance with CAT Standards.</li>
+                        <li>Spearheaded the development of sheet metal components and assemblies.</li>
+                        <li>Applied expertise in material thickness, bend radii, and manufacturing limitations to optimize designs.</li>
+                        <li>Conducted rigorous design validation utilizing simulations and prototyping techniques.</li>
+                        <li>Fostered close collaboration with manufacturing engineers to implement efficient production processes.</li>
+                        <li>Facilitated the procurement process by furnishing suppliers with detailed specifications and technical drawings.</li>
+                        <li>Actively contributed to continuous improvement initiatives aimed at refining design methodologies and streamlining workflows.</li>
+                        <li>Applied Geometric Dimensioning and Tolerancing (GD&T) principles to drawings.</li>
+                        <li>Provided valuable support in modeling and detailing for both the LPSD and IPSD teams.</li>
+                        <li>Gained exposure to Engineering Design Notification (EDN) changes and implemented revisions at the drawing level.</li>
+                        <li>Knowledge of Caterpillar Drafting Standards specific to Sheet metal, Assemblies, and Integration packages.</li>
+                        <li>Knowledge in Teamcenter processes and conversion of CAPT drawings to Pro-E Models.</li>
+                    </ul>
+                </div>
+                
+                <!-- Armtech -->
+                <div class="p-8 rounded-xl card-glass">
+                    <img src="https://upload.wikimedia.org/wikipedia/commons/e/ef/Injection_Moulding.jpg" alt="Injection Molding Machine" class="w-full h-40 object-cover rounded mb-4">
+                    <h3 class="text-3xl font-semibold text-white">Junior Design Engineer at Armtech Engineering</h3>
+                    <p class="text-gray-400">Hyderabad, India</p>
+                    <ul class="list-disc list-inside mt-4 space-y-2 text-gray-300">
+                        <li>Modeling of the component as per the given Drawing and Sample.</li>
+                        <li>Developing 3D models tailored for manufacturing.</li>
+                        <li>Designing die molds for production purposes.</li>
+                        <li>Preparing electrodes for thin wall sections between core and cavity.</li>
+                        <li>Compiling a CTQ dimension list for CMM inspection.</li>
+                        <li>Conducting reverse engineering on existing physical parts.</li>
+                        <li>Troubleshooting various molds, including compression, transfer, and injection types.</li>
+                        <li>Coordinating closely with the design department for product changes.</li>
+                        <li>Demonstrating expertise in GD&T.</li>
+                        <li>Carrying out preventive maintenance and addressing breakdowns.</li>
+                        <li>Fabricating and assembling parts for fixture creation, repair, or modification.</li>
+                        <li>Ensuring quality standards through thorough inspection of all manufactured parts.</li>
+                        <li>Implementing kaizen and 5S methodologies to improve production efficiency.</li>
+                        <li>Conducting tool trials and making necessary rectifications for optimal performance.</li>
+                    </ul>
+                </div>
+            </div>
+        </section>
+
+        <!-- Projects Section -->
+        <section id="projects" class="mb-20">
+            <h2 class="text-4xl md:text-5xl font-bold text-center font-['Orbitron'] text-neon-cyan mb-8">Key Projects</h2>
+            <div class="gradient-line"></div>
+            <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-8 mt-8">
+                <!-- Cyient Project -->
+                <div class="p-6 rounded-xl card-glass">
+                    <img src="http://deere.com/assets/images/region-4/products/harvesting/hero-r4k011349-rrd-1366x347.jpg" alt="John Deere Project" class="w-full h-40 object-cover rounded mb-4">
+                    <h4 class="text-xl font-semibold text-white">Concept Design and Modeling</h4>
+                    <p class="text-gray-400 mt-1">Client: John Deere, Pune</p>
+                    <p class="text-gray-400">Software: Creo 4.0/7.0</p>
+                    <p class="text-sm mt-3 text-gray-200">Key responsibilities:</p>
+                    <ul class="list-disc list-inside text-gray-300 text-sm mt-2">
+                        <li>Developed new concept designs for casting components.</li>
+                        <li>Modeled gearbox child parts including shafts, pinions, and gears.</li>
+                        <li>Designed gearbox housing (Cast Iron) from scratch.</li>
+                        <li>Applied Design for Manufacturability (DFM) and Design for Assembly (DFA) principles.</li>
+                        <li>Developed core and cavity for the differential case.</li>
+                        <li>Produced production drawings with Geometric Dimensioning and Tolerancing (GD&T).</li>
+                        <li>Conducted skeleton modeling, copy-geometry merge inheritance, and reverse engineering.</li>
+                    </ul>
+                </div>
+
+                <!-- Onward Project -->
+                <div class="p-6 rounded-xl card-glass">
+                    <img src="https://s7d2.scene7.com/is/image/Caterpillar/CM20220428-8ef37-59583" alt="Caterpillar Engine" class="w-full h-40 object-cover rounded mb-4">
+                    <h4 class="text-xl font-semibold text-white">Modeling and Detailing</h4>
+                    <p class="text-gray-400 mt-1">Client: Caterpillar EDCI Chennai</p>
+                    <p class="text-gray-400">Software: Creo 2.0/4.0</p>
+                    <p class="text-sm mt-3 text-gray-200">Key responsibilities:</p>
+                    <ul class="list-disc list-inside text-gray-300 text-sm mt-2">
+                        <li>Flywheel Housing for C18 Engine applications.</li>
+                        <li>Creating drawings for Deviation requests.</li>
+                        <li>Detailing Supplier Prints with appropriate specifications.</li>
+                        <li>Modifying designs for the Support Bracket in C18 24M Engine.</li>
+                        <li>Designing and detailing Drive Groups and their sub-parts for the C9.3B Engine.</li>
+                        <li>Supporting Brackets for C18 & C13B Engines.</li>
+                        <li>Designing and detailing Elbows.</li>
+                        <li>Replacement of Compressor & Alternator Groups for C9.3B Engine.</li>
+                        <li>Design and development of cooling system components.</li>
+                        <li>Structural analysis and optimization of engine mounting brackets.</li>
+                        <li>Integration of new emission control technologies.</li>
+                    </ul>
+                </div>
+
+                <!-- GGS Project -->
+                <div class="p-6 rounded-xl card-glass">
+                    <img src="https://s7d2.scene7.com/is/image/Caterpillar/CM20220428-8ef37-59583" alt="Caterpillar Engine" class="w-full h-40 object-cover rounded mb-4">
+                    <h4 class="text-xl font-semibold text-white">Design and Detailing</h4>
+                    <p class="text-gray-400 mt-1">Client: Caterpillar EDCI Chennai</p>
+                    <p class="text-gray-400">Software: Creo 2.0/4.0</p>
+                    <p class="text-sm mt-3 text-gray-200">Key responsibilities:</p>
+                    <ul class="list-disc list-inside text-gray-300 text-sm mt-2">
+                        <li>Flywheel Housing for C18 Engine applications.</li>
+                        <li>Making drawings of Deviation request.</li>
+                        <li>Detailing of Supplier Prints with appropriate specs.</li>
+                        <li>Modifications in Design for the Support Bracket in C18 24M Engine.</li>
+                        <li>Design and detailing of Drive Groups and its sub parts for the C9.3B Engine.</li>
+                        <li>Supporting Brackets for C18 & C13B Engines.</li>
+                        <li>Design and Detailing of Elbows.</li>
+                        <li>Replacement of Compressor & Alternator Groups for C9.3B Engine.</li>
+                    </ul>
+                </div>
+
+                <!-- Armtech Project -->
+                <div class="p-6 rounded-xl card-glass">
+                    <img src="https://upload.wikimedia.org/wikipedia/commons/e/ef/Injection_Moulding.jpg" alt="Armtec Project" class="w-full h-40 object-cover rounded mb-4">
+                    <h4 class="text-xl font-semibold text-white">Part Modeling and Mold Design</h4>
+                    <p class="text-gray-400 mt-1">Client: Armtec</p>
+                    <p class="text-gray-400">Software: Creo 2.0</p>
+                    <p class="text-sm mt-3 text-gray-200">Key responsibilities:</p>
+                    <ul class="list-disc list-inside text-gray-300 text-sm mt-2">
+                        <li>Modeling of the component as per the given Drawing and Sample.</li>
+                        <li>Developing 3D models tailored for manufacturing.</li>
+                        <li>Designing die molds for production purposes.</li>
+                        <li>Preparing electrodes for thin wall sections between core and cavity.</li>
+                        <li>Compiling a CTQ dimension list for CMM inspection.</li>
+                        <li>Conducting reverse engineering on existing physical parts.</li>
+                        <li>Troubleshooting various molds.</li>
+                    </ul>
+                </div>
+            </div>
+        </section>
+
+        <!-- Personal Details Section -->
+        <section id="personal-details" class="mb-20">
+            <h2 class="text-4xl md:text-5xl font-bold text-center font-['Orbitron'] text-neon-cyan mb-8">Personal Details</h2>
+            <div class="gradient-line"></div>
+            <div class="p-8 rounded-xl card-glass grid md:grid-cols-2 gap-4">
+                <div>
+                    <p class="font-semibold text-neon-cyan">Father's Name:</p>
+                    <p class="text-gray-300">Venkateshwara Rao J</p>
+                </div>
+                <div>
+                    <p class="font-semibold text-neon-cyan">Date of Birth:</p>
+                    <p class="text-gray-300">15-03-1997</p>
+                </div>
+                <div>
+                    <p class="font-semibold text-neon-cyan">Languages:</p>
+                    <p class="text-gray-300">Kannada, Telugu, English, Hindi</p>
+                </div>
+                <div>
+                    <p class="font-semibold text-neon-cyan">Marital Status:</p>
+                    <p class="text-gray-300">Unmarried</p>
+                </div>
+                <div class="md:col-span-2">
+                    <p class="font-semibold text-neon-cyan">Permanent Address:</p>
+                    <p class="text-gray-300">#88/1 12th Ward Guditimmapa camp Karatagi, Gangavthi (TQ) Koppal (Dist), Pin:583229 Karnataka</p>
+                </div>
+            </div>
+        </section>
+
+    </div>
+
+    <!-- Footer -->
+    <footer class="p-8 text-center text-gray-400 border-t border-gray-700 mt-20 card-glass">
+        <div class="container mx-auto">
+            <p>&copy; 2024 Eswar J. All rights reserved.</p>
+            <p class="mt-2">Built with a mechanical-themed aesthetic.</p>
+        </div>
+    </footer>
+
+    <script>
+        window.onload = function() {
+            const typedTextElement = document.getElementById('typed-text');
+            const textToType = "I am Eswar J";
+            let i = 0;
+            let speed = 100;
+
+            function typeWriter() {
+                if (i < textToType.length) {
+                    typedTextElement.innerHTML += textToType.charAt(i);
+                    i++;
+                    setTimeout(typeWriter, speed);
+                }
+            }
+
+            typedTextElement.classList.add('typing-effect');
+            typeWriter();
+        };
+    </script>
+</body>
+</html>
